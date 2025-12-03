@@ -111,9 +111,9 @@ const ManagementTeam: React.FC = () => {
                 <div className="relative -mx-8 -mt-8 mb-8">
                   <div className="aspect-square overflow-hidden rounded-t-3xl bg-gradient-to-br from-slate-100 to-slate-200">
                     <img
-                      src={`/team-member-${index + 1}.jpg`}
+                      src={index === 0 ? '/123.jpg' : '/456.jpg'}
                       alt={`${member.name} - ${member.position}`}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                       onError={(e) => {
                         const target = e.target as HTMLImageElement;
                         target.src = `https://images.unsplash.com/photo-${index === 0 ? '1507003211169-0a1dd7228f2d' : '1500648767791-00dcc994a43e'}?w=400&h=400&fit=crop&crop=face&auto=format`;
